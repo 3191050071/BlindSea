@@ -1,0 +1,27 @@
+# Generated binaries, Python dependencies and local editor state
+/build/
+__pycache__/
+*.py[cod]
+/.vs/
+/.idea/
+/.vscode/
+Thumbs.db
+Desktop.ini
+
+# Local verification, concept art and finished media
+/checks/
+/release/
+/extras/
+/art/Vision.png
+/art/Vision.txt
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.flac
+*.exe
+*.zip
+*.obj
+*.pdb

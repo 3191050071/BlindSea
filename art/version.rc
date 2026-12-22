@@ -1,0 +1,25 @@
+#include <winver.h>
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "FileDescription", "盲海 · SOUNDINGS"
+   VALUE "ProductName", "盲海"
+   VALUE "FileVersion", "1.0.0"
+   VALUE "ProductVersion", "1.0.0"
+   VALUE "InternalName", "Soundings"
+   VALUE "OriginalFilename", "BlindSea.exe"
+   VALUE "Comments", "第四声 · The Fourth Note"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END
